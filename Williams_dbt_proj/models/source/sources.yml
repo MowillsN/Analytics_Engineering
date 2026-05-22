@@ -17,3 +17,5 @@ sources:
         description: "This is the dim_product table in the source schema."
       - name: dim_customer
         description: "This is the dim_customer table in the source schema."
+      - name: items
+        description: "This is the items table in the source schema."
